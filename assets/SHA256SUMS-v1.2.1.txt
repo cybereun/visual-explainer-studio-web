@@ -1,0 +1,2 @@
+448cb0d8fa9cb1d200ea5dede8b9f910da73a73c2e735f21bf4dda7e7d1dcc4a  VisualExplainerStudio-v1.2.1-windows-x64-portable.exe
+6ea2079371b410e72a1f53089a86078313ab954cc5ebe5da6f01ddf3062204aa  VisualExplainerStudio-v1.2.1-windows-x64-setup.exe
