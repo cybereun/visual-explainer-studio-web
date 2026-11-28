@@ -15,7 +15,7 @@
 <body>
 <header class="bar wrap">
   <a class="brand" href="./" aria-label="Visual Explainer Studio 홈"><img src="assets/icon.png" alt="" width="35" height="35"><span>Visual Explainer <em>Studio</em></span></a>
-  <nav aria-label="페이지 메뉴"><a href="#demo">예제 영상</a><a href="#features">기능</a><a class="nav-download" href="#download">다운로드 ↓</a></nav>
+  <nav aria-label="페이지 메뉴"><a href="#demo">예제 영상</a><a href="#documentary">Blender 다큐</a><a href="#features">기능</a><a class="nav-download" href="#download">다운로드 ↓</a></nav>
 </header>
 <main>
 <section class="hero wrap">
@@ -24,10 +24,10 @@
     <h1>대본을<br><span>움직이는</span><br>설명으로<span class="period">.</span></h1>
     <p class="lead">제목으로 대본을 만들고, 작동 원리를 3D로 보여 주세요. 자연스러운 한국어 나레이션과 자막을 맞춰 세로 MP4로 출력합니다.</p>
     <div class="buttons">
-      <a class="button solid" href="https://github.com/cybereun/visual-explainer-studio-web/releases/download/v1.3.1/VisualExplainerStudio-v1.3.1-windows-x64-setup.exe">Windows 설치형 <span aria-hidden="true">↓</span></a>
+      <a class="button solid" href="https://github.com/cybereun/visual-explainer-studio-web/releases/download/v1.4.0/VisualExplainerStudio-v1.4.0-windows-x64-setup.exe">Windows 설치형 <span aria-hidden="true">↓</span></a>
       <a class="button quiet" href="#demo">30초 예제 보기 <span aria-hidden="true">↘</span></a>
     </div>
-    <p class="release">v1.3.1 <span>·</span> Windows x64 <span>·</span> 설치형 및 포터블</p>
+    <p class="release">v1.4.0 <span>·</span> Windows x64 <span>·</span> 설치형 및 포터블</p>
   </div>
   <figure class="hero-visual">
     <img src="assets/speaker.webp" alt="진동판과 코일, 자석이 분리된 스피커 3D 모형" width="720" height="734" fetchpriority="high">
@@ -51,13 +51,21 @@
     </video>
   </div>
 </section>
+<section class="demo documentary" id="documentary"><div class="wrap demo-grid">
+  <div><p class="eyebrow">Blender 과학 다큐 예제 · 인준 음성</p>
+  <h2>나이테에 새겨진<br>나무의 성장 기록.</h2>
+  <p>나무 단면에서 시작해 물이 부족한 해의 생장 폭을 비교하고, 여러 표본의 무늬를 맞춰 과거 환경을 읽어 냅니다.</p>
+  <div class="inline"><a href="assets/Tree-Rings-Documentary.mp4" download>MP4 ↓</a><a href="assets/Tree-Rings-Documentary.ko.srt" download>한글 SRT ↓</a><a href="https://www.ncei.noaa.gov/news/how-can-tree-rings-teach-us-about-climate">NOAA 참고 자료 ↗</a></div>
+  </div>
+  <video controls playsinline preload="none" poster="assets/tree-rings-poster.webp" aria-label="인준 성우의 나이테 과학 다큐 미리보기"><source src="assets/Tree-Rings-Documentary.mp4" type="video/mp4"></video>
+</div></section>
 <section class="wrap features" id="features">
   <p class="eyebrow">제작 과정</p>
   <h2>대본부터 세로 MP4까지.</h2>
   <div class="feature-grid">
-    <article><h3>제목을 넣으면 대본이</h3><p>AI가 과학·역사·수학·생활과학에서 질문형 제목, 원리·근거, 3D 연출을 추천합니다. 추천을 골라 로그인한 AI로 대본과 스토리보드를 만들 수 있습니다.</p></article>
-    <article><h3>작동 원리를 3D로</h3><p>Three.js로 빠르게 출력하거나 설치된 Blender Cycles로 금속의 반사와 조명을 표현할 수 있습니다.</p></article>
-    <article><h3>나레이션과 자막을 함께</h3><p>선희·인준·현수 신경망 음성의 읽기 속도를 고르고, 문장별 시간을 맞춰 1080×1920 MP4와 SRT로 내보냅니다.</p></article>
+    <article><h3>제목을 넣으면 대본이</h3><p>AI가 과학·역사·수학·생활과학의 질문을 추천하고 공개 자료를 찾습니다. 질문을 고르면 대본·장면별 카메라·3D 구성을 함께 설계합니다.</p></article>
+    <article><h3>작동 원리를 3D로</h3><p>Blender가 설치되어 있으면 스토리보드 생성부터 선택한 성우와 자막이 들어간 Blender 영상 미리보기까지 이어집니다. 최종 영상은 최대 2분 30초입니다.</p></article>
+    <article><h3>나레이션과 자막을 함께</h3><p>제작 화면에서 선희·인준·현수 음성을 들어보고 성우와 읽기 속도를 고릅니다. 미리 본 영상의 대본과 자막으로 1080×1920 MP4를 내보냅니다.</p></article>
   </div>
   <div class="render-sample"><img src="assets/blender-cutaway.webp" width="560" height="594" loading="lazy" alt="Blender에서 렌더한 스피커의 코일과 자석 단면"><div><p class="eyebrow">Blender Cycles 결과</p><h3>스피커 안쪽까지 보여 주는 단면.</h3><p>절개된 진동판 아래로 코일과 자석이 드러납니다. 재질에 따라 빛이 반사되는 모습은 그대로 영상에 담깁니다.</p><p class="inline"><a href="assets/blender-cutaway.mp4">Blender 출력 예제 재생 ↗</a></p></div></div>
   <figure class="studio"><img src="assets/studio.webp" width="1320" height="825" loading="lazy" alt="장면 목록, 세로 영상 미리보기, 나레이션과 효과 편집기가 있는 실제 화면"><figcaption>Visual Explainer Studio 실제 편집 화면</figcaption></figure>
@@ -74,10 +82,10 @@
 <section class="download" id="download"><div class="wrap download-grid">
   <div><p class="eyebrow">Windows x64</p><h2>다운로드하고<br>바로 시작하세요.</h2><p>설치형은 바탕화면과 시작 메뉴에 바로가기를 추가합니다. 포터블은 쓰기 가능한 폴더에 저장한 뒤 바로 실행할 수 있습니다. 작업 파일은 EXE 옆 <code>VisualExplainerStudio-Data</code> 폴더에 저장됩니다.</p></div>
   <div class="download-card">
-    <h3>Visual Explainer Studio</h3><p>v1.3.1 · Windows x64 · 앱에서 업데이트 확인</p>
-    <a class="button solid" href="https://github.com/cybereun/visual-explainer-studio-web/releases/download/v1.3.1/VisualExplainerStudio-v1.3.1-windows-x64-setup.exe">Windows 설치형 <span aria-hidden="true">↓</span></a>
-    <a class="button quiet portable" href="https://github.com/cybereun/visual-explainer-studio-web/releases/download/v1.3.1/VisualExplainerStudio-v1.3.1-windows-x64-portable.exe">포터블 EXE <span aria-hidden="true">↓</span></a>
-    <div class="inline"><a href="assets/SHA256SUMS-v1.3.1.txt" download>SHA-256</a><a href="third-party-notices.md">오픈소스 고지</a></div>
+    <h3>Visual Explainer Studio</h3><p>v1.4.0 · Windows x64 · 앱에서 업데이트 확인</p>
+    <a class="button solid" href="https://github.com/cybereun/visual-explainer-studio-web/releases/download/v1.4.0/VisualExplainerStudio-v1.4.0-windows-x64-setup.exe">Windows 설치형 <span aria-hidden="true">↓</span></a>
+    <a class="button quiet portable" href="https://github.com/cybereun/visual-explainer-studio-web/releases/download/v1.4.0/VisualExplainerStudio-v1.4.0-windows-x64-portable.exe">포터블 EXE <span aria-hidden="true">↓</span></a>
+    <div class="inline"><a href="assets/SHA256SUMS-v1.4.0.txt" download>SHA-256</a><a href="third-party-notices.md">오픈소스 고지</a></div>
   </div>
 </div></section>
 </main>
