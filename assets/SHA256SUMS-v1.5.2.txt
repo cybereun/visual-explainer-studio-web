@@ -1,0 +1,2 @@
+032f7501593678139ac2d0cf4a42eaf1ac44152741ec9e002646f0abdaa58275  VisualExplainerStudio-v1.5.2-windows-x64-portable.exe
+513bdbc7f5c84a9572e9d788a43a6d1a9f8bf06e9c33a1d2eca097e417af1c28  VisualExplainerStudio-v1.5.2-windows-x64-setup.exe
